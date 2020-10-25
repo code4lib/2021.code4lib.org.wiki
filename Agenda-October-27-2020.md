@@ -30,7 +30,9 @@ Not terribly interesting, but required.
       - Another team member to review and merge
   - Or, make edits on GitHub and open a pull request
   - Or, [Cary's Method](#carys-comment-on-github-workflow)
-  - [README.md](https://github.com/code4lib/2021.code4lib.org/blob/main/README.md)
+  - Supporting Documentation
+    - [Coding Style Guide](https://github.com/code4lib/2021.code4lib.org/wiki/Coding-Guide)
+    - [README.md](https://github.com/code4lib/2021.code4lib.org/blob/main/README.md)
 
 ## Set Goals and Priorities
 - [ ] Theming the site
