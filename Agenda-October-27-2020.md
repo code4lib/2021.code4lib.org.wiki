@@ -29,7 +29,8 @@ Not terribly interesting, but required.
     - Integrate: commit, push, and create a pull request
       - Another team member to review and merge
   - Or, make edits on GitHub and open a pull request
-  - README.md
+  - Or, [Cary's Method](#carys-comment-on-github-workflow)
+  - [README.md](https://github.com/code4lib/2021.code4lib.org/blob/main/README.md)
 
 ## Set Goals and Priorities
 - [ ] Theming the site
