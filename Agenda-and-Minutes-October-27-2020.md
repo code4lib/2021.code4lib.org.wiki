@@ -1,6 +1,6 @@
 ## Agenda
 
-Anchor to minutes
+[Anchor to minutes](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-and-Minutes-October-27-2020#meeting-notes-oct27-300pm)
 
 ### Team Member Introductions
 Obligatory introductions. Let's get to know one another. 
