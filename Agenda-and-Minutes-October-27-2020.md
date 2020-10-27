@@ -77,7 +77,7 @@ Not terribly interesting, but required.
 - Peer-review will be preferred, but not programmed into the system.
 - Primary communication method: GitHub Slack (Website Chanel) + GitHub Wiki (for raw materials)
 
-### Upcoming Sprint (goals and action items)
+### Upcoming sprint (goals and action items)
 
 - **Goals**: Have content updated and proposed design set for next meeting. Ideally have site active by Dec. 1 (4-5 weeks from now).
 - **Initial issue creation**: Derek
