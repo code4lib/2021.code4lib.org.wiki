@@ -19,6 +19,6 @@
 - [Project coding style guide](https://github.com/code4lib/2021.code4lib.org/wiki/Coding-Guide)
 - [FromSheetsToJekyll tool](https://phette23.github.io/fromSheetsToJekyll/)
 
-# Meeting Agendas
+# Meeting Agendas & Minutes
 
 1. [Agenda & Minutes October 27 2020](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-October-27-2020)
