@@ -66,9 +66,12 @@ Not terribly interesting, but required.
 
 - [**2021.code4lib.org**](https://2021.code4lib.org) will be eventual URL. DNS will be set once site is ready.
 - [Temporary preview site](http://code4lib.org/2021.code4lib.org)
-- The live virtual conference platform will be the center for 2021 Conference so this website will largely be a promotional/registration tool. It is possible it might be needed for ancillary purposes such as schedule or poster presentations
+- Conference dates March 22-26. Online only. Format will again be single track with lightning talks and longer presentations and some form of poster sessions. Possibly with shorter 3-4 hour days.
+- However, live virtual conference platform will be the center for 2021 Conference so this website will largely be a promotional/registration tool. It is possible it might be needed for ancillary purposes such as schedule or poster presentations
 - Need to review and modify the content of sub-sessions on the General Info page. Tailor to a virtual conference.
+- Need to include info about sponsorship.
 - Reach out to the Planning and social committees for updated info.
+- Ideally have a site that is plug and play for 2022.
 
 ### Workflow and communication
 - Three week sprints
