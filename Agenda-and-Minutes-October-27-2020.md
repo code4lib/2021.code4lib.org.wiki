@@ -54,13 +54,13 @@ Not terribly interesting, but required.
     - If an issues is reported, and it's interest or matches your skillset, grab it.
 
 #### Cary’s comment on GitHub workflow:
-- When I work on GitHub projects that have an diverse contributor base (like us), I generally use forks and pull requests rather than branches. While this does not have the ultimate flexibility of branching and merging, I think that it is less work and less overhead than branching.
+- When I work on GitHub projects that have a diverse contributor base (like us), I generally use forks and pull requests rather than branches. While this does not have the ultimate flexibility of branching and merging, I think that it is less work and less overhead than branching.
 
 ***
 
 ## Meeting Notes Oct.27 3:00pm
 
-- Attendees: Derek Zoladz, Jerry Yarnetsky, Cary Gordon, Andrew Hickner, Ranti Junus, Meng Qu
+- Attendees: Derek Zoladz, Cary Gordon, Andrew Hickner, Ranti Junus, Meng Qu, and Jerry Yarnetsky.
 
 ### Initial state of the site
 
