@@ -1,5 +1,7 @@
 ## Agenda
 
+Anchor to minutes
+
 ### Team Member Introductions
 Obligatory introductions. Let's get to know one another. 
 - Name, affiliation, title, role(s)
