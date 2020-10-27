@@ -56,7 +56,7 @@ Not terribly interesting, but required.
 ## Meeting Notes Oct.27 3:00pm
 - Attendees: Derek Zoladz, Jerry Yarnetsky, Cary Gordon, Andrew Hickner, Ranti Junus, Meng Qu
 - CSS(SCSS) and Re-Design work: Julia, Derek, Meng
-- Scheduled Meetings: Monday at 3:00pm, every three weeks.
+- Scheduled Meetings: Monday at 3:00pm ET, every three weeks.
 - The different roles of C4D website page vs. Conference Platform Page: The live virtual conference platform will be the center for 2021 Conference; not this website we are working on.
 - [code4lib.org/2021.code4lib.org](code4lib.org/2021.code4lib.org) Will be the URL but not yet settled on its DNS
 - Need to review and modify the content of sub-sessions on the General Info page. Tailor to a virtual conference.
