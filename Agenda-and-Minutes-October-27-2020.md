@@ -1,4 +1,6 @@
-## Team Member Introductions
+## Agenda
+
+### Team Member Introductions
 Obligatory introductions. Let's get to know one another. 
 - Name, affiliation, title, role(s)
 - Technical skills & interests
@@ -6,7 +8,7 @@ Obligatory introductions. Let's get to know one another.
 - What do you want to get out of this experience?
 - What do you need from me to get going?
 
-## Organize & Plan
+### Organize & Plan
 Let's build a communications and work plan.
 - [ ] Establish Meeting Schedule
   - Regular meetings every 3 weeks 
@@ -17,7 +19,7 @@ Let's build a communications and work plan.
   - Email
   - Zoom for scheduled meetings, or impromptu one-on-one screen sharing sessions
 
-## Workflow
+### Workflow
 Not terribly interesting, but required.
 - GitHub Issues
   - Obvious mistake that needs to be corrected or amended? Open an issue.
@@ -34,7 +36,7 @@ Not terribly interesting, but required.
     - [Coding Style Guide](https://github.com/code4lib/2021.code4lib.org/wiki/Coding-Guide)
     - [README.md](https://github.com/code4lib/2021.code4lib.org/blob/main/README.md)
 
-## Set Goals and Priorities
+### Set Goals and Priorities
 - [ ] Theming the site
   - Hero image, color palette, typography/font
   - Initial ideas? Volunteer(s) to lead this effort? 
@@ -49,15 +51,16 @@ Not terribly interesting, but required.
     - Feel free to self-assign to any issues ❤️ 
     - If an issues is reported, and it's interest or matches your skillset, grab it.
 
-### Cary’s comment on GitHub workflow:
+#### Cary’s comment on GitHub workflow:
 - When I work on GitHub projects that have an diverse contributor base (like us), I generally use forks and pull requests rather than branches. While this does not have the ultimate flexibility of branching and merging, I think that it is less work and less overhead than branching.
 
 ***
 
 ## Meeting Notes Oct.27 3:00pm
+
 - Attendees: Derek Zoladz, Jerry Yarnetsky, Cary Gordon, Andrew Hickner, Ranti Junus, Meng Qu
 
-## Initial state of the site
+### Initial state of the site
 
 - [**2021.code4lib.org**](https://2021.code4lib.org) will be eventual URL. DNS will be set once site is ready.
 - The live virtual conference platform will be the center for 2021 Conference so this website will largely be a promotional/registration tool. It is possible it might be needed for ancillary purposes such as schedule or poster presentations
@@ -72,7 +75,7 @@ Not terribly interesting, but required.
 - Peer-review will be preferred, but not programmed into the system.
 - Primary communication method: GitHub Slack (Website Chanel) + GitHub Wiki (for raw materials)
 
-## Upcoming Sprint (goals and action items)
+### Upcoming Sprint (goals and action items)
 
 - **Goals**: Have content updated and proposed design set for next meeting. Ideally have site active by Dec. 1 (4-5 weeks from now).
 - **Initial issue creation**: Derek
@@ -80,7 +83,7 @@ Not terribly interesting, but required.
 - **Content review**: Derek, Ranti, and Jerr
 - **Hero image**: Julia?
 
-## Next meeting 
+### Next meeting 
 
 Monday, Nov. 16, 2020 @ 3pm EST
 Subsequent meetings every 3 weeks
