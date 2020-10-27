@@ -21,4 +21,4 @@
 
 # Meeting Agendas & Minutes
 
-1. [Agenda & Minutes October 27 2020](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-October-27-2020)
+1. [Agenda & Minutes October 27 2020](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-and-Minutes-October-27-2020)
