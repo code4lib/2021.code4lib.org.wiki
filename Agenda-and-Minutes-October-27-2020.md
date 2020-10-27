@@ -83,7 +83,7 @@ Not terribly interesting, but required.
 - **Initial issue creation**: Derek
 - **Re-Design work**: Julia and Meng
 - **Content review**: Derek, Ranti, and Jerr
-- **Hero image**: Julia?
+- **Hero image**: Julia
 
 ### Next meeting 
 
