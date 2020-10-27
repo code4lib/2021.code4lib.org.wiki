@@ -49,22 +49,38 @@ Not terribly interesting, but required.
     - Feel free to self-assign to any issues ❤️ 
     - If an issues is reported, and it's interest or matches your skillset, grab it.
 
-
-## Cary’s comment on GitHub workflow:
+### Cary’s comment on GitHub workflow:
 - When I work on GitHub projects that have an diverse contributor base (like us), I generally use forks and pull requests rather than branches. While this does not have the ultimate flexibility of branching and merging, I think that it is less work and less overhead than branching.
+
+***
 
 ## Meeting Notes Oct.27 3:00pm
 - Attendees: Derek Zoladz, Jerry Yarnetsky, Cary Gordon, Andrew Hickner, Ranti Junus, Meng Qu
-- CSS(SCSS) and Re-Design work: Julia, Derek, Meng
-- Scheduled Meetings: Monday at 3:00pm ET, every three weeks.
-- The different roles of C4D website page vs. Conference Platform Page: The live virtual conference platform will be the center for 2021 Conference; not this website we are working on.
-- [code4lib.org/2021.code4lib.org](code4lib.org/2021.code4lib.org) Will be the URL but not yet settled on its DNS
+
+## Initial state of the site
+
+- [**2021.code4lib.org**](https://2021.code4lib.org) will be eventual URL. DNS will be set once site is ready.
+- The live virtual conference platform will be the center for 2021 Conference so this website will largely be a promotional/registration tool. It is possible it might be needed for ancillary purposes such as schedule or poster presentations
 - Need to review and modify the content of sub-sessions on the General Info page. Tailor to a virtual conference.
-- Reach out to the Planning Committee for updated info.
-- The primary communication method: GitHub Slack (Website Chanel) + GitHub Wiki
+- Reach out to the Planning and social committees for updated info.
+
+### Workflow and communication
+- Three week sprints
 - GitHub Issues (by tags) will be the project management platform.
-- Feel free to open or self-assign tasks in GitHub Issues. Derek will open at least 2 right after this meeting. (Hero image will be separate)
-- A week or so get ideas flow (contents)
-- It will take 3 weeks to update the design. In the next 4/5 weeks open the DNS to let the website live.
-- How do we want to work together in Git? Using Branches and/or Forking, based on self experiences.
-- Assign someone to allow commits? Or everyone can commit merges? Peer-review is not going to be mandatory but it is preferred.
+- Feel free to open or self-assign tasks in GitHub Issues. Derek will open initial issues
+- Use Branches and/or Forking for changes, then submit pull request for another committee member to review. 
+- Peer-review will be preferred, but not programmed into the system.
+- Primary communication method: GitHub Slack (Website Chanel) + GitHub Wiki (for raw materials)
+
+## Upcoming Sprint (goals and action items)
+
+- **Goals**: Have content updated and proposed design set for next meeting. Ideally have site active by Dec. 1 (4-5 weeks from now).
+- **Initial issue creation**: Derek
+- **Re-Design work**: Julia and Meng
+- **Content review**: Derek, Ranti, and Jerr
+- **Hero image**: Julia?
+
+## Next meeting 
+
+Monday, Nov. 16, 2020 @ 3pm EST
+Subsequent meetings every 3 weeks
