@@ -12,6 +12,7 @@
   - Hero image
   - Color scheme
   - Typography/font
+
 Decision: we will go with the Proposal B
 
 ***
