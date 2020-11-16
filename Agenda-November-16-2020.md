@@ -92,7 +92,7 @@
 
 ## Meeting Notes Nov. 16 3:00pm
 
-- Attendees:
+- Attendees: Derek Z., Ranti J., Julia C-H., Cary G., Andrew H.
 
 ### Next meeting 
 
