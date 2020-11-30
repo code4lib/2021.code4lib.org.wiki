@@ -23,4 +23,5 @@
 
 1. [Agenda & Minutes October 27 2020](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-and-Minutes-October-27-2020)
 2. [Agenda November 16 2020](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-November-16-2020)
-    - [2021 - Banner and Color Theme](https://github.com/code4lib/2021.code4lib.org/wiki/2021---Banner-and-Color-scheme)
+    - [2021 - Banner and Color Theme](https://github.com/code4lib/2021.code4lib.org/issues/43#issuecomment-732473050)
+3. [Agenda December 7 2020](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-December-7-2020)
