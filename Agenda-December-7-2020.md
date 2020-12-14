@@ -14,7 +14,10 @@
 
 ***
 ### Meeting Notes Dec. 7th 3:00pm
-- Attendees: 
+- Attendees: Andrew Hickner, Ranti Junus, Cary Gordon, Derek Zoladz, Julia Caffrey-Hill, Jerry Yarnetsky
+
+* conversation about accessibility issues. Derek created issues to assign while Jerry explained issues he discovered. 
+
 ***
 
 ### Next meeting 
