@@ -18,3 +18,4 @@
 1. [Agenda October 27 2020](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-October-27-2020)
 2. [Agenda November 16 2020](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-November-16-2020)
 3. [Agenda December 7 2020](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-December-7-2020)
+4. [Agenda December 28 2020](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-December-28-2020)
