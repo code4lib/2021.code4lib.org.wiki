@@ -3,6 +3,10 @@
 #### Discussion Topics
 - [ ] Program Page Enhancements
   - a dropdown or other control at the top that changes the timezone from EST to a timezone of your choice.
+- [ ] Archiving Conference Content
+  - How long is the content on Whova persists?
+  - What will happen after the conference ends?
+  - Will it be available perpetually or will it eventually get dropped?
 
 
 #### Set Goals and Priorities
