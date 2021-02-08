@@ -18,7 +18,7 @@
 ### Meeting Notes Feb. 8th 4:15pm
 - Attendees:
 
-***
+*** [Meeting minutes Google Doc](https://docs.google.com/document/d/1arSsyEoocLBn3fotbkvNXJm76VcvrGED8ZerFR3HPaE/edit?usp=sharing): will transfer notes here after meeting
 
 ### Last meeting 
 Monday, March 1st, 2020 @ 4:15pm EST
