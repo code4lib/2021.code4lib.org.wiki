@@ -18,13 +18,13 @@
 ### Meeting Notes Feb. 8th 4:15pm (feel free to edit as needed!)
 - Attendees: Julia Caffrey-Hill, Cary Gordon, Ranti Junus, Meng Qu, Jerry Yarnetsky, Derek Zoladz,
 
-***  Program Page Enhancements ideas
+### Program Page Enhancements ideas
 
 - a dropdown or other control at the top that changes the timezone from EST to a timezone of your choice.
 - Have a box on top with "now on air" and link to Whova, but still have an overall schedule below it.
 - Having time as a field. Check the time vs system time a) to allow "now on air" functionality and b) allow people to choose their timezone
 
-** Preserving Conference Content & Access
+### Preserving Conference Content & Access
 
 **How long is the content on Whova persists?**
 - Forever or until out of business- content from 2 years ago is still up. 
@@ -36,6 +36,8 @@
 **Will it be available perpetually or will it eventually get dropped?**
 - Yes, until someone decides otherwise. 
 - Maybe consider moving content to Internet Archive down the line
+
+### Conference model
 
 **How will the conference proceed?**
 - The conference won't have the infrastructure for high end coordination so all presentations will be pre-recorded. 
