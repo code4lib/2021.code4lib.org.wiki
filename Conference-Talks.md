@@ -76,7 +76,7 @@ speakers:
 slides: 
 ```
 
-Values in brackets `[]` represent Spreatsheet Column Labels. For the initial ingest, it is not necessary to have all the values (e.g. day, group, spot, length might not be known) as these will be decided later. Set the title, description, and date fields (pick the first day of the conference for all talks—again, the actual talk dates can be modified later).
+Values in brackets `[]` represent Spreadsheet Column Labels. For the initial ingest, it is not necessary to have all the values (e.g. day, group, spot, length might not be known) as these will be decided later. Set the title, description, and date fields (pick the first day of the conference for all talks—again, the actual talk dates can be modified later).
 
 Download and unzip the resulting file and put contents into `/_posts`.
 
