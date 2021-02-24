@@ -26,5 +26,5 @@
     - [2021 - Banner and Color Theme](https://github.com/code4lib/2021.code4lib.org/issues/43#issuecomment-732473050)
 3. [Agenda December 7 2020](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-December-7-2020)
 4. [Agenda December 28 2020](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-December-28-2020)
-5. [Agenda February 8 2021](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-February-8th-2020)
+5. [Agenda February 8 2021](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-February-8th-2021)
 6. [Agenda March 1 2021](https://github.com/code4lib/2021.code4lib.org/wiki/Agenda-March--1-2021)
