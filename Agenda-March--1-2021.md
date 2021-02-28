@@ -3,6 +3,7 @@
 ### Final 
 - [ ] Managing Social Events
 - [ ] Peri Conference Update
+- [ ] GitHub Issues
 
 ### Day-of Responsibilities
 - [ ] Availability? Session interests?
